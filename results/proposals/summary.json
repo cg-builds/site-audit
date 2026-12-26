@@ -49,19 +49,23 @@
     },
     {
       "model": "qwen3.8:27b",
-      "proposals": 3,
+      "proposals": 138,
       "errors": 0,
-      "sentences": 27,
-      "refusedBefore": 0,
-      "rateBefore": 0,
-      "refusedAfterRewrite": 0,
-      "rateAfterRewrite": 0,
+      "sentences": 881,
+      "refusedBefore": 27,
+      "rateBefore": 3.1,
+      "refusedAfterRewrite": 4,
+      "rateAfterRewrite": 0.5,
       "delivered": 0,
-      "rewritten": 0,
-      "flagged": 0,
-      "medianMs": 57025,
-      "maxMs": 58479,
-      "reasons": {}
+      "rewritten": 25,
+      "flagged": 4,
+      "medianMs": 2765,
+      "maxMs": 94033,
+      "reasons": {
+        "off_topic": 21,
+        "wrong_section": 3,
+        "other_problem": 6
+      }
     }
   ]
 }

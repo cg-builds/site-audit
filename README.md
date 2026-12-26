@@ -132,12 +132,13 @@ Each finding takes a fixed share of its category (`COST` in `src/score.mjs`). Ti
 
 ### Proposal writing
 
-Every flawed fixture audit (46 sites), seeds 41, 42 and 43, so 138 proposals per model. "Unsupported" is a sentence the claim checker (`src/claims.mjs`) refuses. A refused sentence gets one rewrite; what fails twice is taken out and the proposal is flagged for a look, so nothing unsupported is delivered. Models ran on Ollama on a desktop PC. The third model, `qwen3.8:27b`, is being rerun on the current code; its row is added when that run ends.
+Every flawed fixture audit (46 sites), seeds 41, 42 and 43, so 138 proposals per model. "Unsupported" is a sentence the claim checker (`src/claims.mjs`) refuses. A refused sentence gets one rewrite; what fails twice is taken out and the proposal is flagged for a look, so nothing unsupported is delivered. Models ran on Ollama on a desktop PC.
 
 | Model | Sentences | Unsupported, first draft | Unsupported, after one rewrite | Delivered | Proposals flagged | Median time | Source and command |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `qwen3:4b` | 922 | 59 (6.4%) | 13 (1.4%) | 0 | 12 of 138 | 1.4 s | `results/proposals/summary.json`, `tools/dev npm run eval:proposal` |
 | `qwen3:8b` | 1077 | 64 (5.9%) | 30 (2.8%) | 0 | 21 of 138 | 2.0 s | as above |
+| `qwen3.8:27b` | 881 | 27 (3.1%) | 4 (0.5%) | 0 | 4 of 138 | 2.8 s | as above |
 
 ### Real sites
 
