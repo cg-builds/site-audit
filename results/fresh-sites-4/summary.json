@@ -1,0 +1,252 @@
+{
+  "note": "First run: the checks were final before any of these sites was read.",
+  "labels": "made in a browser by an AI session, not by a person",
+  "sites": {
+    "total": 21,
+    "leftOut": 0,
+    "audited": 20,
+    "blocked": 1,
+    "failed": 0
+  },
+  "flaws": {
+    "total": 16,
+    "withCheck": 16,
+    "caught": 9,
+    "missed": 5,
+    "blocked": 2,
+    "withoutCheck": 0
+  },
+  "controls": {
+    "sites": 11,
+    "audited": 11,
+    "blocked": 0,
+    "visibleAlarms": 0,
+    "wrongAlarms": 0,
+    "scores": [
+      60,
+      75,
+      78,
+      79,
+      82,
+      87,
+      88,
+      89,
+      89,
+      90,
+      98
+    ]
+  },
+  "secondLook": {
+    "seen": 16,
+    "gone": 0,
+    "unclear": 0,
+    "notReviewed": 0
+  },
+  "checks": [
+    {
+      "check": "broken.coming_soon",
+      "labelled": 1,
+      "caught": 0,
+      "missed": 1,
+      "blocked": 0,
+      "alarms": 0,
+      "right": 0,
+      "wrong": 0,
+      "notReviewed": 0
+    },
+    {
+      "check": "broken.wrong_redirect",
+      "labelled": 1,
+      "caught": 1,
+      "missed": 0,
+      "blocked": 0,
+      "alarms": 1,
+      "right": 0,
+      "wrong": 1,
+      "notReviewed": 0
+    },
+    {
+      "check": "find.builder_title",
+      "labelled": 3,
+      "caught": 2,
+      "missed": 1,
+      "blocked": 0,
+      "alarms": 0,
+      "right": 0,
+      "wrong": 0,
+      "notReviewed": 0
+    },
+    {
+      "check": "phones.no_viewport",
+      "labelled": 2,
+      "caught": 1,
+      "missed": 1,
+      "blocked": 0,
+      "alarms": 0,
+      "right": 0,
+      "wrong": 0,
+      "notReviewed": 0
+    },
+    {
+      "check": "reach.no_phone",
+      "labelled": 1,
+      "caught": 1,
+      "missed": 0,
+      "blocked": 0,
+      "alarms": 0,
+      "right": 0,
+      "wrong": 0,
+      "notReviewed": 0
+    },
+    {
+      "check": "reach.phone_link_mismatch",
+      "labelled": 1,
+      "caught": 1,
+      "missed": 0,
+      "blocked": 0,
+      "alarms": 0,
+      "right": 0,
+      "wrong": 0,
+      "notReviewed": 0
+    },
+    {
+      "check": "reach.phone_not_tappable",
+      "labelled": 4,
+      "caught": 2,
+      "missed": 1,
+      "blocked": 1,
+      "alarms": 0,
+      "right": 0,
+      "wrong": 0,
+      "notReviewed": 0
+    },
+    {
+      "check": "reach.two_phones",
+      "labelled": 1,
+      "caught": 0,
+      "missed": 1,
+      "blocked": 0,
+      "alarms": 0,
+      "right": 0,
+      "wrong": 0,
+      "notReviewed": 0
+    },
+    {
+      "check": "trust.old_copyright",
+      "labelled": 2,
+      "caught": 1,
+      "missed": 0,
+      "blocked": 1,
+      "alarms": 0,
+      "right": 0,
+      "wrong": 0,
+      "notReviewed": 0
+    }
+  ],
+  "notCaught": [
+    {
+      "check": "reach.two_phones",
+      "kind": "two numbers, no word on which",
+      "outcome": "missed",
+      "secondLook": "seen",
+      "reason": "the two numbers sit side by side in one contact block, which the check reads as offered on purpose"
+    },
+    {
+      "check": "reach.phone_not_tappable",
+      "kind": "phone not tappable",
+      "outcome": "blocked",
+      "secondLook": "seen",
+      "reason": "the site answered the audit with HTTP 403, though it opened in the labelling browser, so nothing was judged"
+    },
+    {
+      "check": "trust.old_copyright",
+      "kind": "old copyright year",
+      "outcome": "blocked",
+      "secondLook": "seen",
+      "reason": "the site answered the audit with HTTP 403, though it opened in the labelling browser, so nothing was judged"
+    },
+    {
+      "check": "reach.phone_not_tappable",
+      "kind": "phone not tappable",
+      "outcome": "missed",
+      "secondLook": "seen",
+      "reason": "the home footer number is plain text, but the about page has a call link, and the check only fires when no page checked has one"
+    },
+    {
+      "check": "phones.no_viewport",
+      "kind": "not set up for phones",
+      "outcome": "missed",
+      "secondLook": "seen",
+      "reason": "a wrong forward alarm stopped the audit: the builder's address forwards to the same site on the builder's other domain"
+    },
+    {
+      "check": "find.builder_title",
+      "kind": "builder default title",
+      "outcome": "missed",
+      "secondLook": "seen",
+      "reason": "a wrong forward alarm stopped the audit: the builder's address forwards to the same site on the builder's other domain"
+    },
+    {
+      "check": "broken.coming_soon",
+      "kind": "no site yet",
+      "outcome": "missed",
+      "secondLook": "seen",
+      "reason": "the host's \"almost here, upload your website\" wording is not among the coming soon or host default wordings"
+    }
+  ],
+  "otherWrong": [
+    {
+      "check": "broken.wrong_redirect",
+      "reason": "the builder's address forwards to the same site under the builder's other domain, so the visitor sees the business's own site",
+      "sites": 1,
+      "controls": 0
+    }
+  ],
+  "noCheck": [],
+  "firedOnSites": {
+    "reach.no_booking_link": 18,
+    "trust.no_privacy_policy": 11,
+    "a11y.low_contrast": 10,
+    "a11y.other_issues": 10,
+    "find.no_local_business_schema": 9,
+    "reach.no_email": 8,
+    "speed.heavy_page": 8,
+    "speed.slow_lcp": 8,
+    "trust.no_cookie_choice": 8,
+    "find.no_share_preview": 7,
+    "reach.no_contact_form": 7,
+    "a11y.missing_alt": 5,
+    "speed.heavy_scripts": 5,
+    "find.missing_meta_description": 4,
+    "find.no_sitemap": 4,
+    "find.vague_links": 3,
+    "phones.small_tap_targets": 3,
+    "speed.oversized_images": 3,
+    "a11y.mouse_only": 2,
+    "broken.wrong_redirect": 2,
+    "find.builder_title": 2,
+    "find.duplicate_titles": 2,
+    "find.inner_no_description": 2,
+    "find.inner_no_h1": 2,
+    "find.missing_h1": 2,
+    "find.social_not_in_schema": 2,
+    "find.thin_content": 2,
+    "phones.no_viewport": 2,
+    "phones.small_text": 2,
+    "reach.no_cta": 2,
+    "reach.no_phone": 2,
+    "reach.phone_not_tappable": 2,
+    "a11y.video_no_captions": 1,
+    "broken.broken_links": 1,
+    "broken.no_https": 1,
+    "broken.ssl_expiring": 1,
+    "find.moved_links": 1,
+    "find.noindex": 1,
+    "find.orphan_pages": 1,
+    "find.short_description": 1,
+    "find.short_title": 1,
+    "reach.form_needs_js": 1,
+    "reach.phone_link_mismatch": 1,
+    "trust.old_copyright": 1
+  }
+}

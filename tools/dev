@@ -1,0 +1,9 @@
+#!/bin/bash
+# Run a command in the dev image (Node.js 22, Chromium, openssl) with this folder mounted.
+# Usage: tools/dev node src/cli.mjs example.com
+set -euo pipefail
+cd "$(dirname "$0")/.."
+image=site-audit-dev
+docker image inspect "$image" >/dev/null 2>&1 || docker build -t "$image" -f Dockerfile.dev .
+exec docker run --rm --init --shm-size=1g --security-opt "seccomp=$PWD/docker/seccomp.json" --cpus "${DEV_CPUS:-6}" --user "$(id -u):$(id -g)" -e HOME=/tmp -e CI=true \
+  -v "$PWD":/app -v /app/node_modules -w /app ${DEV_DOCKER_ARGS:-} "$image" "$@"

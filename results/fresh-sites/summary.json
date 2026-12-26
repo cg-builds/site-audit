@@ -1,0 +1,245 @@
+{
+  "note": "First run: the checks were final before any of these sites was read.",
+  "labels": "made in a browser by an AI session, not by a person",
+  "sites": {
+    "total": 20,
+    "leftOut": 0,
+    "audited": 20,
+    "blocked": 0,
+    "failed": 0
+  },
+  "flaws": {
+    "total": 13,
+    "withCheck": 8,
+    "caught": 5,
+    "missed": 3,
+    "blocked": 0,
+    "withoutCheck": 5
+  },
+  "controls": {
+    "sites": 8,
+    "audited": 8,
+    "blocked": 0,
+    "visibleAlarms": 1,
+    "wrongAlarms": 1,
+    "scores": [
+      64,
+      65,
+      73,
+      81,
+      82,
+      84,
+      86,
+      90
+    ]
+  },
+  "secondLook": {
+    "seen": 13,
+    "gone": 0,
+    "unclear": 0,
+    "notReviewed": 0
+  },
+  "checks": [
+    {
+      "check": "broken.dead_button",
+      "labelled": 1,
+      "caught": 1,
+      "missed": 0,
+      "blocked": 0,
+      "alarms": 2,
+      "right": 0,
+      "wrong": 2,
+      "notReviewed": 0
+    },
+    {
+      "check": "broken.map_error",
+      "labelled": 0,
+      "caught": 0,
+      "missed": 0,
+      "blocked": 0,
+      "alarms": 1,
+      "right": 1,
+      "wrong": 0,
+      "notReviewed": 0
+    },
+    {
+      "check": "broken.menu_links_home",
+      "labelled": 0,
+      "caught": 0,
+      "missed": 0,
+      "blocked": 0,
+      "alarms": 1,
+      "right": 0,
+      "wrong": 1,
+      "notReviewed": 0
+    },
+    {
+      "check": "broken.parked",
+      "labelled": 2,
+      "caught": 2,
+      "missed": 0,
+      "blocked": 0,
+      "alarms": 0,
+      "right": 0,
+      "wrong": 0,
+      "notReviewed": 0
+    },
+    {
+      "check": "broken.placeholder_text",
+      "labelled": 2,
+      "caught": 0,
+      "missed": 2,
+      "blocked": 0,
+      "alarms": 0,
+      "right": 0,
+      "wrong": 0,
+      "notReviewed": 0
+    },
+    {
+      "check": "broken.site_down",
+      "labelled": 2,
+      "caught": 2,
+      "missed": 0,
+      "blocked": 0,
+      "alarms": 0,
+      "right": 0,
+      "wrong": 0,
+      "notReviewed": 0
+    },
+    {
+      "check": "find.builder_title",
+      "labelled": 1,
+      "caught": 0,
+      "missed": 1,
+      "blocked": 0,
+      "alarms": 0,
+      "right": 0,
+      "wrong": 0,
+      "notReviewed": 0
+    },
+    {
+      "check": "reach.phone_link_mismatch",
+      "labelled": 0,
+      "caught": 0,
+      "missed": 0,
+      "blocked": 0,
+      "alarms": 1,
+      "right": 0,
+      "wrong": 1,
+      "notReviewed": 0
+    },
+    {
+      "check": "reach.placeholder_email",
+      "labelled": 0,
+      "caught": 0,
+      "missed": 0,
+      "blocked": 0,
+      "alarms": 1,
+      "right": 0,
+      "wrong": 1,
+      "notReviewed": 0
+    }
+  ],
+  "notCaught": [
+    {
+      "check": "broken.placeholder_text",
+      "kind": "coming soon page instead of a site",
+      "outcome": "missed",
+      "secondLook": "seen",
+      "reason": "a builder 'Launching Soon' page with a signup box; no check knows coming soon wording and it is not a parking page"
+    },
+    {
+      "check": "broken.placeholder_text",
+      "kind": "placeholder phone number",
+      "outcome": "missed",
+      "secondLook": "seen",
+      "reason": "888-888-5555 is not in the placeholder wording and only one number shows next to it, so neither check took it"
+    },
+    {
+      "check": "find.builder_title",
+      "kind": "default page title",
+      "outcome": "missed",
+      "secondLook": "seen",
+      "reason": "'Page Navigation' is the Google Sites default, which is not in the list of builder titles"
+    }
+  ],
+  "otherWrong": [
+    {
+      "check": "phones.no_viewport",
+      "reason": "Wix sends phones its own layout built at 320 px, which phones scale to the screen; on a phone it reads as a phone page",
+      "sites": 3,
+      "controls": 2
+    }
+  ],
+  "noCheck": [
+    {
+      "kind": "free builder address with builder ad",
+      "count": 2
+    },
+    {
+      "kind": "address belongs to another business",
+      "count": 1
+    },
+    {
+      "kind": "misspelled email address",
+      "count": 1
+    },
+    {
+      "kind": "misspelled town name",
+      "count": 1
+    }
+  ],
+  "firedOnSites": {
+    "a11y.other_issues": 9,
+    "find.no_local_business_schema": 8,
+    "find.no_share_preview": 7,
+    "reach.no_booking_link": 7,
+    "speed.heavy_scripts": 7,
+    "a11y.low_contrast": 6,
+    "find.inner_no_description": 6,
+    "reach.no_contact_form": 6,
+    "reach.no_email": 6,
+    "speed.slow_lcp": 6,
+    "a11y.missing_alt": 5,
+    "find.missing_meta_description": 5,
+    "trust.no_cookie_choice": 5,
+    "phones.no_viewport": 4,
+    "reach.long_form": 4,
+    "reach.phone_not_tappable": 4,
+    "trust.no_privacy_policy": 4,
+    "a11y.mouse_only": 3,
+    "broken.dead_button": 3,
+    "find.inner_no_h1": 3,
+    "find.moved_links": 3,
+    "find.short_title": 3,
+    "phones.small_tap_targets": 3,
+    "speed.heavy_page": 3,
+    "broken.broken_links": 2,
+    "broken.parked": 2,
+    "broken.site_down": 2,
+    "find.duplicate_titles": 2,
+    "find.missing_h1": 2,
+    "find.no_sitemap": 2,
+    "find.orphan_pages": 2,
+    "reach.form_needs_js": 2,
+    "trust.old_copyright": 2,
+    "a11y.autoplay_video": 1,
+    "a11y.file_name_alt": 1,
+    "a11y.missing_labels": 1,
+    "broken.map_error": 1,
+    "broken.menu_links_home": 1,
+    "broken.mixed_content": 1,
+    "find.duplicate_tags": 1,
+    "find.messy_urls": 1,
+    "find.short_description": 1,
+    "find.social_not_in_schema": 1,
+    "find.thin_content": 1,
+    "phones.small_text": 1,
+    "reach.no_phone": 1,
+    "reach.phone_link_mismatch": 1,
+    "reach.placeholder_email": 1,
+    "speed.layout_shift": 1,
+    "speed.oversized_images": 1,
+    "speed.slow_server": 1
+  }
+}

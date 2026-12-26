@@ -1,0 +1,62 @@
+{
+  "runs": 25,
+  "maxSpread": 0,
+  "marksStable": true,
+  "findingsStable": true,
+  "medianMs": 25742,
+  "minMs": 18772,
+  "maxMs": 27650,
+  "machine": "Intel(R) Core(TM) i7-8750H CPU @ 2.20GHz, 6 CPUs given to the container",
+  "sites": [
+    {
+      "site": "maple-ridge-landscaping",
+      "runs": 5,
+      "min": 100,
+      "max": 100,
+      "spread": 0,
+      "rawLighthouseSpread": 0,
+      "marksStable": true,
+      "findingsStable": true
+    },
+    {
+      "site": "riverbend-auto",
+      "runs": 5,
+      "min": 72,
+      "max": 72,
+      "spread": 0,
+      "rawLighthouseSpread": 0,
+      "marksStable": true,
+      "findingsStable": true
+    },
+    {
+      "site": "foxglove-photography",
+      "runs": 5,
+      "min": 78,
+      "max": 78,
+      "spread": 0,
+      "rawLighthouseSpread": 0,
+      "marksStable": true,
+      "findingsStable": true
+    },
+    {
+      "site": "lakeside-dental",
+      "runs": 5,
+      "min": 78,
+      "max": 78,
+      "spread": 0,
+      "rawLighthouseSpread": 0,
+      "marksStable": true,
+      "findingsStable": true
+    },
+    {
+      "site": "harbor-light-cleaning",
+      "runs": 5,
+      "min": 75,
+      "max": 75,
+      "spread": 0,
+      "rawLighthouseSpread": 0,
+      "marksStable": true,
+      "findingsStable": true
+    }
+  ]
+}

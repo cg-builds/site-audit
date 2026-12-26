@@ -1,0 +1,22 @@
+{
+  "runs": 5,
+  "maxSpread": 0,
+  "marksStable": true,
+  "findingsStable": true,
+  "medianMs": 47923,
+  "minMs": 47367,
+  "maxMs": 48539,
+  "machine": "Intel(R) Core(TM) i7-8750H CPU @ 2.20GHz, 6 CPUs given to the container",
+  "sites": [
+    {
+      "site": "cg-builds.com",
+      "runs": 5,
+      "min": 80,
+      "max": 80,
+      "spread": 0,
+      "rawLighthouseSpread": 1,
+      "marksStable": true,
+      "findingsStable": true
+    }
+  ]
+}

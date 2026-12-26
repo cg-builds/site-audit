@@ -1,0 +1,290 @@
+{
+  "note": "First run: the checks were final before any of these sites was read.",
+  "labels": "checked in a browser by an AI session, not by a person",
+  "sites": {
+    "total": 22,
+    "leftOut": 4,
+    "audited": 21,
+    "blocked": 1,
+    "failed": 0
+  },
+  "flaws": {
+    "total": 22,
+    "withCheck": 16,
+    "caught": 9,
+    "missed": 6,
+    "blocked": 1,
+    "withoutCheck": 6
+  },
+  "controls": {
+    "sites": 6,
+    "audited": 6,
+    "blocked": 0,
+    "visibleAlarms": 0,
+    "wrongAlarms": 0,
+    "scores": [
+      63,
+      65,
+      67,
+      70,
+      72,
+      82
+    ]
+  },
+  "secondLook": {
+    "seen": 18,
+    "gone": 1,
+    "unclear": 3,
+    "notReviewed": 0
+  },
+  "checks": [
+    {
+      "check": "broken.dead_button",
+      "labelled": 5,
+      "caught": 3,
+      "missed": 2,
+      "blocked": 0,
+      "alarms": 0,
+      "right": 0,
+      "wrong": 0,
+      "notReviewed": 0
+    },
+    {
+      "check": "broken.map_error",
+      "labelled": 1,
+      "caught": 0,
+      "missed": 1,
+      "blocked": 0,
+      "alarms": 0,
+      "right": 0,
+      "wrong": 0,
+      "notReviewed": 0
+    },
+    {
+      "check": "broken.parked",
+      "labelled": 2,
+      "caught": 0,
+      "missed": 1,
+      "blocked": 1,
+      "alarms": 0,
+      "right": 0,
+      "wrong": 0,
+      "notReviewed": 0
+    },
+    {
+      "check": "broken.placeholder_text",
+      "labelled": 2,
+      "caught": 1,
+      "missed": 1,
+      "blocked": 0,
+      "alarms": 0,
+      "right": 0,
+      "wrong": 0,
+      "notReviewed": 0
+    },
+    {
+      "check": "broken.site_down",
+      "labelled": 1,
+      "caught": 1,
+      "missed": 0,
+      "blocked": 0,
+      "alarms": 0,
+      "right": 0,
+      "wrong": 0,
+      "notReviewed": 0
+    },
+    {
+      "check": "find.builder_title",
+      "labelled": 1,
+      "caught": 1,
+      "missed": 0,
+      "blocked": 0,
+      "alarms": 0,
+      "right": 0,
+      "wrong": 0,
+      "notReviewed": 0
+    },
+    {
+      "check": "find.missing_title",
+      "labelled": 1,
+      "caught": 1,
+      "missed": 0,
+      "blocked": 0,
+      "alarms": 0,
+      "right": 0,
+      "wrong": 0,
+      "notReviewed": 0
+    },
+    {
+      "check": "reach.email_link_mismatch",
+      "labelled": 1,
+      "caught": 1,
+      "missed": 0,
+      "blocked": 0,
+      "alarms": 0,
+      "right": 0,
+      "wrong": 0,
+      "notReviewed": 0
+    },
+    {
+      "check": "reach.phone_link_mismatch",
+      "labelled": 1,
+      "caught": 1,
+      "missed": 0,
+      "blocked": 0,
+      "alarms": 0,
+      "right": 0,
+      "wrong": 0,
+      "notReviewed": 0
+    },
+    {
+      "check": "reach.two_phones",
+      "labelled": 1,
+      "caught": 0,
+      "missed": 1,
+      "blocked": 0,
+      "alarms": 0,
+      "right": 0,
+      "wrong": 0,
+      "notReviewed": 0
+    }
+  ],
+  "notCaught": [
+    {
+      "check": "broken.placeholder_text",
+      "kind": "template text",
+      "outcome": "missed",
+      "secondLook": "gone",
+      "reason": "the words are no longer on the page"
+    },
+    {
+      "check": "broken.parked",
+      "kind": "domain for sale or expired",
+      "outcome": "blocked",
+      "secondLook": "seen",
+      "reason": "an empty page whose script forwards to a for sale page; the audit does not follow script forwards"
+    },
+    {
+      "check": "broken.parked",
+      "kind": "domain for sale or expired",
+      "outcome": "missed",
+      "secondLook": "seen",
+      "reason": "an expired domain notice in words the check does not know, so the notice page was scored like a normal site"
+    },
+    {
+      "check": "broken.dead_button",
+      "kind": "one button or menu item goes nowhere",
+      "outcome": "missed",
+      "secondLook": "seen",
+      "reason": "a script listens near the button, so the check held back although the link opens the home page"
+    },
+    {
+      "check": "broken.dead_button",
+      "kind": "one button or menu item goes nowhere",
+      "outcome": "missed",
+      "secondLook": "unclear",
+      "reason": "the menu item opens a list, so its \"#\" link may be normal and the label may be wrong"
+    },
+    {
+      "check": "reach.two_phones",
+      "kind": "two different phone numbers",
+      "outcome": "missed",
+      "secondLook": "seen",
+      "reason": "one page shows both numbers side by side, which the check takes as on purpose"
+    },
+    {
+      "check": "broken.map_error",
+      "kind": "map shows an error",
+      "outcome": "missed",
+      "secondLook": "seen",
+      "reason": "the check looks for the wording \"didn't load\" and this map says \"can't load\""
+    }
+  ],
+  "otherWrong": [
+    {
+      "check": "phones.no_viewport",
+      "reason": "the site sends phones a different page with the right tag, and the crawler does not say it is a phone",
+      "sites": 5,
+      "controls": 3
+    },
+    {
+      "check": "phones.no_viewport",
+      "reason": "the tag sets only the starting zoom, which phone browsers also fit to the screen",
+      "sites": 2,
+      "controls": 1
+    }
+  ],
+  "noCheck": [
+    {
+      "kind": "address belongs to another business",
+      "count": 3
+    },
+    {
+      "kind": "doubled word in the title",
+      "count": 1
+    },
+    {
+      "kind": "social icons go to the website builder",
+      "count": 1
+    },
+    {
+      "kind": "text under the wrong heading",
+      "count": 1
+    }
+  ],
+  "firedOnSites": {
+    "find.no_local_business_schema": 12,
+    "reach.no_booking_link": 12,
+    "a11y.other_issues": 11,
+    "find.no_share_preview": 11,
+    "a11y.low_contrast": 10,
+    "find.inner_no_description": 10,
+    "trust.no_privacy_policy": 9,
+    "speed.heavy_scripts": 8,
+    "speed.slow_lcp": 8,
+    "find.missing_meta_description": 7,
+    "phones.no_viewport": 7,
+    "speed.heavy_page": 7,
+    "a11y.missing_alt": 6,
+    "phones.sideways_scroll": 6,
+    "speed.oversized_images": 6,
+    "a11y.mouse_only": 5,
+    "trust.no_cookie_choice": 5,
+    "find.inner_no_h1": 4,
+    "find.orphan_pages": 4,
+    "phones.small_tap_targets": 4,
+    "reach.long_form": 4,
+    "reach.no_contact_form": 4,
+    "broken.dead_button": 3,
+    "broken.old_address_links": 3,
+    "find.duplicate_titles": 3,
+    "find.short_title": 3,
+    "find.vague_links": 3,
+    "reach.form_needs_js": 3,
+    "reach.no_email": 3,
+    "reach.phone_not_tappable": 3,
+    "a11y.autoplay_video": 2,
+    "a11y.missing_labels": 2,
+    "a11y.video_no_captions": 2,
+    "broken.broken_links": 2,
+    "broken.http_not_redirected": 2,
+    "find.missing_h1": 2,
+    "find.social_not_in_schema": 2,
+    "reach.no_phone": 2,
+    "trust.old_copyright": 2,
+    "broken.broken_images": 1,
+    "broken.mixed_content": 1,
+    "broken.placeholder_text": 1,
+    "broken.site_down": 1,
+    "broken.ssl_expiring": 1,
+    "find.builder_title": 1,
+    "find.missing_title": 1,
+    "find.moved_links": 1,
+    "find.no_sitemap": 1,
+    "find.short_description": 1,
+    "find.thin_content": 1,
+    "reach.email_link_mismatch": 1,
+    "reach.no_cta": 1,
+    "reach.phone_link_mismatch": 1
+  }
+}

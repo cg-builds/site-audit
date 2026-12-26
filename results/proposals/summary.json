@@ -1,0 +1,67 @@
+{
+  "sites": 46,
+  "seeds": "41,42,43",
+  "models": [
+    {
+      "model": "qwen3:4b",
+      "proposals": 138,
+      "errors": 0,
+      "sentences": 922,
+      "refusedBefore": 59,
+      "rateBefore": 6.4,
+      "refusedAfterRewrite": 13,
+      "rateAfterRewrite": 1.4,
+      "delivered": 0,
+      "rewritten": 45,
+      "flagged": 12,
+      "medianMs": 1358,
+      "maxMs": 3651,
+      "reasons": {
+        "promise": 4,
+        "price": 1,
+        "off_topic": 27,
+        "wrong_section": 4,
+        "other_problem": 7,
+        "number": 19
+      }
+    },
+    {
+      "model": "qwen3:8b",
+      "proposals": 138,
+      "errors": 0,
+      "sentences": 1077,
+      "refusedBefore": 64,
+      "rateBefore": 5.9,
+      "refusedAfterRewrite": 30,
+      "rateAfterRewrite": 2.8,
+      "delivered": 0,
+      "rewritten": 44,
+      "flagged": 21,
+      "medianMs": 1999,
+      "maxMs": 5504,
+      "reasons": {
+        "promise": 13,
+        "off_topic": 27,
+        "wrong_section": 7,
+        "other_problem": 5,
+        "number": 14
+      }
+    },
+    {
+      "model": "qwen3.8:27b",
+      "proposals": 3,
+      "errors": 0,
+      "sentences": 27,
+      "refusedBefore": 0,
+      "rateBefore": 0,
+      "refusedAfterRewrite": 0,
+      "rateAfterRewrite": 0,
+      "delivered": 0,
+      "rewritten": 0,
+      "flagged": 0,
+      "medianMs": 57025,
+      "maxMs": 58479,
+      "reasons": {}
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "note": "First run: the checks were final before any of these sites was read.",
+  "labels": "made in a browser by an AI session, not by a person",
+  "sites": {
+    "total": 21,
+    "leftOut": 0,
+    "audited": 18,
+    "blocked": 3,
+    "failed": 0
+  },
+  "flaws": {
+    "total": 17,
+    "withCheck": 14,
+    "caught": 8,
+    "missed": 3,
+    "blocked": 3,
+    "withoutCheck": 3
+  },
+  "controls": {
+    "sites": 9,
+    "audited": 9,
+    "blocked": 0,
+    "visibleAlarms": 1,
+    "wrongAlarms": 1,
+    "scores": [
+      74,
+      77,
+      78,
+      86,
+      86,
+      87,
+      89,
+      95,
+      95
+    ]
+  },
+  "secondLook": {
+    "seen": 7,
+    "gone": 1,
+    "unclear": 0,
+    "notReviewed": 9
+  },
+  "checks": [
+    {
+      "check": "broken.coming_soon",
+      "labelled": 1,
+      "caught": 0,
+      "missed": 0,
+      "blocked": 1,
+      "alarms": 0,
+      "right": 0,
+      "wrong": 0,
+      "notReviewed": 0
+    },
+    {
+      "check": "broken.menu_links_home",
+      "labelled": 0,
+      "caught": 0,
+      "missed": 0,
+      "blocked": 0,
+      "alarms": 1,
+      "right": 0,
+      "wrong": 1,
+      "notReviewed": 0
+    },
+    {
+      "check": "broken.parked",
+      "labelled": 1,
+      "caught": 0,
+      "missed": 1,
+      "blocked": 0,
+      "alarms": 0,
+      "right": 0,
+      "wrong": 0,
+      "notReviewed": 0
+    },
+    {
+      "check": "broken.placeholder_text",
+      "labelled": 0,
+      "caught": 0,
+      "missed": 0,
+      "blocked": 0,
+      "alarms": 1,
+      "right": 0,
+      "wrong": 1,
+      "notReviewed": 0
+    },
+    {
+      "check": "broken.wrong_redirect",
+      "labelled": 0,
+      "caught": 0,
+      "missed": 0,
+      "blocked": 0,
+      "alarms": 1,
+      "right": 0,
+      "wrong": 1,
+      "notReviewed": 0
+    },
+    {
+      "check": "find.builder_title",
+      "labelled": 3,
+      "caught": 2,
+      "missed": 1,
+      "blocked": 0,
+      "alarms": 0,
+      "right": 0,
+      "wrong": 0,
+      "notReviewed": 0
+    },
+    {
+      "check": "find.missing_title",
+      "labelled": 0,
+      "caught": 0,
+      "missed": 0,
+      "blocked": 0,
+      "alarms": 1,
+      "right": 1,
+      "wrong": 0,
+      "notReviewed": 0
+    },
+    {
+      "check": "find.thin_content",
+      "labelled": 1,
+      "caught": 0,
+      "missed": 0,
+      "blocked": 1,
+      "alarms": 0,
+      "right": 0,
+      "wrong": 0,
+      "notReviewed": 0
+    },
+    {
+      "check": "phones.no_viewport",
+      "labelled": 2,
+      "caught": 1,
+      "missed": 0,
+      "blocked": 1,
+      "alarms": 0,
+      "right": 0,
+      "wrong": 0,
+      "notReviewed": 0
+    },
+    {
+      "check": "phones.sideways_scroll",
+      "labelled": 1,
+      "caught": 1,
+      "missed": 0,
+      "blocked": 0,
+      "alarms": 0,
+      "right": 0,
+      "wrong": 0,
+      "notReviewed": 0
+    },
+    {
+      "check": "reach.no_phone",
+      "labelled": 1,
+      "caught": 0,
+      "missed": 1,
+      "blocked": 0,
+      "alarms": 0,
+      "right": 0,
+      "wrong": 0,
+      "notReviewed": 0
+    },
+    {
+      "check": "reach.phone_not_tappable",
+      "labelled": 2,
+      "caught": 2,
+      "missed": 0,
+      "blocked": 0,
+      "alarms": 0,
+      "right": 0,
+      "wrong": 0,
+      "notReviewed": 0
+    },
+    {
+      "check": "reach.two_phones",
+      "labelled": 0,
+      "caught": 0,
+      "missed": 0,
+      "blocked": 0,
+      "alarms": 1,
+      "right": 0,
+      "wrong": 1,
+      "notReviewed": 0
+    },
+    {
+      "check": "trust.old_copyright",
+      "labelled": 2,
+      "caught": 2,
+      "missed": 0,
+      "blocked": 0,
+      "alarms": 0,
+      "right": 0,
+      "wrong": 0,
+      "notReviewed": 0
+    }
+  ],
+  "notCaught": [
+    {
+      "check": "phones.no_viewport",
+      "kind": "not set up for phones",
+      "outcome": "blocked",
+      "secondLook": "seen",
+      "reason": "the site refused the audit (HTTP 466), so nothing was judged"
+    },
+    {
+      "check": "find.builder_title",
+      "kind": "default page title",
+      "outcome": "missed",
+      "secondLook": "seen",
+      "reason": "the title check only fires when the whole title is 'Home'; here 'HOME' is followed by the site address"
+    },
+    {
+      "check": "reach.no_phone",
+      "kind": "no phone number",
+      "outcome": "missed",
+      "secondLook": "gone",
+      "reason": "the label was wrong: the home page footer shows a phone number written without a space after the area code, which the labelling helper did not read as a number; the tool reported it as a number that cannot be tapped, which is right"
+    },
+    {
+      "check": "broken.coming_soon",
+      "kind": "coming soon page instead of a site",
+      "outcome": "blocked",
+      "secondLook": "seen",
+      "reason": "the 'We'll Be Back Soon' notice has 17 words, so the audit called the page too empty to judge instead of naming it"
+    },
+    {
+      "check": "broken.parked",
+      "kind": "domain for sale or expired",
+      "outcome": "missed",
+      "secondLook": "seen",
+      "reason": "the parking page draws its notice ('This domain has expired') by script after the audit read it; the audit saw 13 words and the domain name"
+    },
+    {
+      "check": "find.thin_content",
+      "kind": "blank page",
+      "outcome": "blocked",
+      "secondLook": "seen",
+      "reason": "the audit called the blank page too empty to judge: right that it is empty, but it gives no finding"
+    }
+  ],
+  "otherWrong": [
+    {
+      "check": "reach.two_phones",
+      "reason": "the second number is a nearby motel's, on a page of tips for travellers, and the page names the motel next to it",
+      "sites": 1,
+      "controls": 0
+    },
+    {
+      "check": "broken.menu_links_home",
+      "reason": "the menu items are builder scroll links (data-anchor) that move down the same page; the scroll fix covered single buttons, not the menu check",
+      "sites": 1,
+      "controls": 0
+    },
+    {
+      "check": "broken.wrong_redirect",
+      "reason": "the .net address forwards to the same business at the same name with .com",
+      "sites": 1,
+      "controls": 0
+    },
+    {
+      "check": "broken.placeholder_text",
+      "reason": "a row of slideshow dots on an inner page, read as a dotted placeholder line",
+      "sites": 1,
+      "controls": 1
+    }
+  ],
+  "noCheck": [
+    {
+      "kind": "builder ad",
+      "count": 2
+    },
+    {
+      "kind": "address belongs to another business",
+      "count": 1
+    }
+  ],
+  "firedOnSites": {
+    "a11y.low_contrast": 10,
+    "a11y.other_issues": 10,
+    "reach.no_booking_link": 10,
+    "reach.no_contact_form": 9,
+    "find.no_share_preview": 8,
+    "find.no_local_business_schema": 7,
+    "trust.no_cookie_choice": 6,
+    "find.duplicate_titles": 5,
+    "find.missing_h1": 5,
+    "trust.no_privacy_policy": 5,
+    "find.inner_no_h1": 4,
+    "find.missing_meta_description": 4,
+    "find.social_not_in_schema": 4,
+    "reach.no_email": 4,
+    "reach.phone_not_tappable": 4,
+    "speed.slow_lcp": 4,
+    "a11y.missing_alt": 3,
+    "find.inner_no_description": 3,
+    "find.short_title": 3,
+    "speed.heavy_scripts": 3,
+    "a11y.missing_labels": 2,
+    "find.bad_canonical": 2,
+    "find.builder_title": 2,
+    "find.no_sitemap": 2,
+    "find.short_description": 2,
+    "find.thin_content": 2,
+    "find.vague_links": 2,
+    "phones.small_tap_targets": 2,
+    "phones.small_text": 2,
+    "speed.layout_shift": 2,
+    "speed.oversized_images": 2,
+    "trust.old_copyright": 2,
+    "a11y.mouse_only": 1,
+    "broken.http_not_redirected": 1,
+    "broken.menu_links_home": 1,
+    "broken.no_https": 1,
+    "broken.placeholder_text": 1,
+    "broken.ssl_expiring": 1,
+    "broken.wrong_redirect": 1,
+    "find.missing_title": 1,
+    "find.noindex": 1,
+    "find.orphan_pages": 1,
+    "phones.no_viewport": 1,
+    "phones.sideways_scroll": 1,
+    "reach.form_needs_js": 1,
+    "reach.long_form": 1,
+    "reach.no_cta": 1,
+    "reach.no_phone": 1,
+    "reach.two_phones": 1,
+    "speed.heavy_page": 1
+  }
+}

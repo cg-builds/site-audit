@@ -1,0 +1,738 @@
+{
+  "sites": 67,
+  "cleanSites": 18,
+  "blockedSites": 3,
+  "blockedRecognised": 3,
+  "wronglyBlocked": 0,
+  "cleanSitesWithFindings": 0,
+  "checks": 80,
+  "planted": 105,
+  "found": 105,
+  "falseAlarms": 0,
+  "precision": 100,
+  "recall": 100,
+  "medianMs": 25657,
+  "maxMs": 53509,
+  "perCheck": [
+    {
+      "check": "broken.site_down",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "broken.suspended",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "broken.parked",
+      "planted": 7,
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "broken.coming_soon",
+      "planted": 2,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "broken.wrong_redirect",
+      "planted": 2,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "find.noindex",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "find.robots_block_all",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "find.no_sitemap",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "find.builder_title",
+      "planted": 3,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "find.missing_title",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "find.missing_meta_description",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "find.missing_h1",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "find.no_local_business_schema",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "find.bad_canonical",
+      "planted": 2,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "find.inner_noindex",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "find.ai_crawlers_blocked",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "find.needs_js",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "find.thin_content",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "find.duplicate_titles",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "find.inner_no_description",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "find.invalid_schema",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "find.social_not_in_schema",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "find.sitemap_wrong_host",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "find.orphan_pages",
+      "planted": 2,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "find.messy_urls",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "find.vague_links",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "find.short_title",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "find.short_description",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "find.duplicate_tags",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "find.inner_no_h1",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "find.no_share_preview",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "find.sitemap_bad_pages",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "find.moved_links",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "reach.phone_not_tappable",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "reach.phone_link_mismatch",
+      "planted": 2,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "reach.email_link_mismatch",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "reach.two_phones",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "reach.placeholder_phone",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "reach.no_phone",
+      "planted": 2,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "reach.placeholder_email",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "reach.no_email",
+      "planted": 2,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "reach.no_contact_form",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "reach.form_needs_js",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "reach.no_booking_link",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "reach.no_cta",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "reach.long_form",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "phones.no_viewport",
+      "planted": 3,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "phones.sideways_scroll",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "phones.small_text",
+      "planted": 3,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "phones.small_tap_targets",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "speed.slow_lcp",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "speed.heavy_page",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "speed.layout_shift",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "speed.slow_server",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "speed.oversized_images",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "speed.heavy_scripts",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "a11y.missing_alt",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "a11y.low_contrast",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "a11y.missing_labels",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "a11y.other_issues",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "a11y.autoplay_video",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "a11y.video_no_captions",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "a11y.mouse_only",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "broken.ssl_error",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "broken.ssl_expiring",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "broken.no_https",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "broken.broken_links",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "broken.menu_links_home",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "broken.dead_button",
+      "planted": 3,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "broken.map_error",
+      "planted": 3,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "broken.placeholder_text",
+      "planted": 3,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "broken.broken_images",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "broken.http_not_redirected",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "broken.mixed_content",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "broken.old_address_links",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "broken.redirect_chain",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "a11y.file_name_alt",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "trust.no_privacy_policy",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "trust.no_cookie_choice",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    },
+    {
+      "check": "trust.old_copyright",
+      "planted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100,
+      "recall": 100
+    }
+  ]
+}

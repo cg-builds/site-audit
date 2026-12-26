@@ -1,0 +1,1178 @@
+[
+ {
+  "id": "2e4a7f4271a797d4487d185e",
+  "name": "Sunny Paws Grooming",
+  "result": {
+   "input": "https://sunny-paws-grooming.test/",
+   "url": "https://sunny-paws-grooming.test/",
+   "startUrl": "https://sunny-paws-grooming.test/",
+   "title": "Sunny Paws Grooming | Dog grooming and nail trims in Stonebridge, NY",
+   "auditedAt": "2026-12-26T03:08:32.863Z",
+   "ms": 26924,
+   "timings": {
+    "home": 24,
+    "robots": 1848,
+    "crawl": 8330,
+    "measure": 15773,
+    "evidence": 792
+   },
+   "requests": 7,
+   "pages": [
+    {
+     "url": "https://sunny-paws-grooming.test/",
+     "status": 200,
+     "ms": 22,
+     "title": "Sunny Paws Grooming | Dog grooming and nail trims in Stonebridge, NY",
+     "description": "Sunny Paws Grooming serves Stonebridge, New York. Dog grooming and nail trims. Call or write for a free quote.",
+     "h1": "Dog grooming and nail trims in Stonebridge",
+     "words": 88,
+     "linkedFrom": 4,
+     "noindex": false,
+     "unlinked": false
+    },
+    {
+     "url": "https://sunny-paws-grooming.test/services",
+     "status": 200,
+     "ms": 10,
+     "title": "Services | Sunny Paws Grooming",
+     "description": "What Sunny Paws Grooming does in Stonebridge and nearby.",
+     "h1": "Our services",
+     "words": 70,
+     "linkedFrom": 4,
+     "noindex": false,
+     "unlinked": false
+    },
+    {
+     "url": "https://sunny-paws-grooming.test/about",
+     "status": 200,
+     "ms": 11,
+     "title": "About | Sunny Paws Grooming",
+     "description": "Who runs Sunny Paws Grooming and how we work.",
+     "h1": "About Sunny Paws Grooming",
+     "words": 55,
+     "linkedFrom": 4,
+     "noindex": false,
+     "unlinked": false
+    },
+    {
+     "url": "https://sunny-paws-grooming.test/contact",
+     "status": 200,
+     "ms": 11,
+     "title": "Contact | Sunny Paws Grooming",
+     "description": "How to reach Sunny Paws Grooming in Stonebridge.",
+     "h1": "Contact us",
+     "words": 60,
+     "linkedFrom": 4,
+     "noindex": false,
+     "unlinked": false
+    },
+    {
+     "url": "https://sunny-paws-grooming.test/privacy",
+     "status": 200,
+     "ms": 12,
+     "title": "Privacy | Sunny Paws Grooming",
+     "description": "What Sunny Paws Grooming does with your details.",
+     "h1": "Privacy policy",
+     "words": 50,
+     "linkedFrom": 4,
+     "noindex": false,
+     "unlinked": false
+    }
+   ],
+   "skippedByRobots": [],
+   "unread": [],
+   "notChecked": [],
+   "cutShort": false,
+   "stopped": null,
+   "homeShot": "home.png",
+   "phone": {
+    "file": "phone.jpg",
+    "width": 390,
+    "height": 1011
+   },
+   "measured": {
+    "lighthouse": {
+     "version": "13.9.1",
+     "performance": 100,
+     "accessibility": 95,
+     "fcpMs": 781,
+     "lcpMs": 781,
+     "tbtMs": 0,
+     "cls": 0,
+     "bytes": 3679,
+     "lcpSnippet": "<p>",
+     "scriptBytes": 0,
+     "bigImages": [],
+     "biggest": {
+      "url": "https://sunny-paws-grooming.test/",
+      "bytes": 3679
+     },
+     "runs": 3
+    },
+    "axe": {
+     "version": "4.14.1",
+     "violations": [
+      {
+       "rule": "color-contrast",
+       "impact": "serious",
+       "help": "Elements must meet minimum color contrast ratio thresholds",
+       "count": 1,
+       "snippet": "<p class=\"note\">Please bring proof of vaccination for your dog on the first visit.</p>",
+       "selector": ".note"
+      }
+     ]
+    },
+    "errors": []
+   },
+   "score": {
+    "total": 80,
+    "mark": "amber",
+    "complete": true,
+    "categories": [
+     {
+      "id": "find",
+      "name": "Can customers find you",
+      "weight": 25,
+      "percent": 100,
+      "points": 25,
+      "mark": "green",
+      "findings": []
+     },
+     {
+      "id": "reach",
+      "name": "Can customers reach you",
+      "weight": 25,
+      "percent": 20,
+      "points": 5,
+      "mark": "red",
+      "findings": [
+       "F1",
+       "F2",
+       "F4"
+      ]
+     },
+     {
+      "id": "phones",
+      "name": "Works on phones",
+      "weight": 15,
+      "percent": 100,
+      "points": 15,
+      "mark": "green",
+      "findings": []
+     },
+     {
+      "id": "speed",
+      "name": "Speed",
+      "weight": 15,
+      "percent": 100,
+      "points": 15,
+      "mark": "green",
+      "findings": []
+     },
+     {
+      "id": "broken",
+      "name": "Broken things",
+      "weight": 10,
+      "percent": 100,
+      "points": 10,
+      "mark": "green",
+      "findings": []
+     },
+     {
+      "id": "a11y",
+      "name": "Accessibility",
+      "weight": 10,
+      "percent": 95,
+      "points": 9.5,
+      "mark": "green",
+      "findings": [
+       "F3"
+      ]
+     }
+    ]
+   },
+   "findings": [
+    {
+     "id": "F1",
+     "check": "reach.phone_not_tappable",
+     "category": "reach",
+     "severity": "high",
+     "title": "The phone number cannot be tapped",
+     "detail": "The number (555) 555-0107 is plain text, not a tap to call link.",
+     "why": "On a phone, people expect to tap the number to call. If they have to copy it, many give up.",
+     "fix": "Turn every phone number on the site into a tap to call link.",
+     "evidence": {
+      "url": "https://sunny-paws-grooming.test/",
+      "snippet": "<span class=\"phone\">Call (555) 555-0107</span>",
+      "link": null,
+      "screenshot": "F1-reach-phone_not_tappable.png",
+      "crop": true,
+      "spot": {
+       "x": 0.046153846153846156,
+       "y": 0.10725766567754698,
+       "w": 0.3608173076923077,
+       "h": 0.02605712166172107
+      }
+     }
+    },
+    {
+     "id": "F2",
+     "check": "reach.placeholder_email",
+     "category": "reach",
+     "severity": "high",
+     "title": "The email address is a template placeholder",
+     "detail": "The email link points to you@example.com, a template placeholder.",
+     "why": "Messages sent to it never reach you, and customers think you ignored them.",
+     "fix": "Replace the placeholder with the real business email address.",
+     "evidence": {
+      "url": "https://sunny-paws-grooming.test/",
+      "snippet": "<a href=\"mailto:you@example.com\">Email us</a>",
+      "link": "mailto:you@example.com",
+      "screenshot": "F2-reach-placeholder_email.png",
+      "crop": true,
+      "spot": {
+       "x": 0.046153846153846156,
+       "y": 0.9470666419386746,
+       "w": 0.13569711538461537,
+       "h": 0.01582591493570722
+      }
+     }
+    },
+    {
+     "id": "F3",
+     "check": "a11y.low_contrast",
+     "category": "a11y",
+     "severity": "medium",
+     "title": "Some text is too pale to read",
+     "detail": "1 piece of text has too little contrast with the background.",
+     "why": "Pale text is hard to read outdoors, on older screens and for many older customers.",
+     "fix": "Use darker text or a lighter background until the contrast is at least 4.5 to 1.",
+     "evidence": {
+      "url": "https://sunny-paws-grooming.test/",
+      "snippet": "<p class=\"note\">Please bring proof of vaccination for your dog on the first visit.</p>",
+      "link": null,
+      "screenshot": "F3-a11y-low_contrast.png",
+      "crop": true,
+      "spot": {
+       "x": 0.046153846153846156,
+       "y": 0.7240819732937686,
+       "w": 0.9076923076923077,
+       "h": 0.05211424332344214
+      }
+     }
+    },
+    {
+     "id": "F4",
+     "check": "reach.no_booking_link",
+     "category": "reach",
+     "severity": "low",
+     "title": "No way to book online",
+     "detail": "None of the pages checked links to online booking.",
+     "why": "A booking link lets customers pick a time without a phone call.",
+     "fix": "Add a \"Book now\" button that opens an online calendar.",
+     "evidence": {
+      "url": "https://sunny-paws-grooming.test/",
+      "snippet": "No booking or scheduling link in the pages checked.",
+      "link": null,
+      "screenshot": "F4-reach-no_booking_link.png",
+      "crop": false
+     }
+    }
+   ]
+  },
+  "proposal": {
+   "sections": [
+    {
+     "id": "wrong",
+     "heading": "What is wrong",
+     "items": [
+      {
+       "text": "The phone number cannot be tapped.",
+       "cites": [
+        "F1"
+       ]
+      },
+      {
+       "text": "People expect to tap it to call, but they have to copy it instead.",
+       "cites": [
+        "F1"
+       ]
+      },
+      {
+       "text": "The email address is a template placeholder.",
+       "cites": [
+        "F2"
+       ]
+      },
+      {
+       "text": "Messages sent to it never reach you, and customers think you ignored them.",
+       "cites": [
+        "F2"
+       ]
+      },
+      {
+       "text": "Some text is too pale to read.",
+       "cites": [
+        "F3"
+       ]
+      },
+      {
+       "text": "It’s hard to read outdoors, on older screens and for many older customers.",
+       "cites": [
+        "F3"
+       ]
+      },
+      {
+       "text": "There is no way to book online.",
+       "cites": [
+        "F4"
+       ]
+      },
+      {
+       "text": "A booking link lets customers pick a time without a phone call.",
+       "cites": [
+        "F4"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fixes",
+     "heading": "What I would fix, in this order",
+     "items": [
+      {
+       "text": "Turn every phone number on the site into a tap to call link.",
+       "cites": [
+        "F1"
+       ]
+      },
+      {
+       "text": "Replace the placeholder with the real business email address.",
+       "cites": [
+        "F2"
+       ]
+      },
+      {
+       "text": "Use darker text or a lighter background until the contrast is at least 4.5 to 1.",
+       "cites": [
+        "F3"
+       ]
+      },
+      {
+       "text": "Add a \"Book now\" button that opens an online calendar.",
+       "cites": [
+        "F4"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "get",
+     "heading": "What you get",
+     "items": [
+      {
+       "text": "Customers can tap the phone number to call you directly.",
+       "cites": [
+        "F1"
+       ]
+      },
+      {
+       "text": "Messages sent to your real email address will reach you.",
+       "cites": [
+        "F2"
+       ]
+      },
+      {
+       "text": "Customers can book a time without calling you.",
+       "cites": [
+        "F4"
+       ]
+      }
+     ]
+    }
+   ],
+   "flagged": false,
+   "removed": [],
+   "uncovered": [],
+   "stats": {
+    "sentences": 15,
+    "unsupportedBefore": 0,
+    "rewritten": false,
+    "sentencesAfter": 15,
+    "unsupportedAfterRewrite": 0,
+    "unsupportedDelivered": 0
+   },
+   "ms": 66953,
+   "model": "qwen3:8b"
+  }
+ },
+ {
+  "id": "c4429878b5d22aa2d9760155",
+  "name": "Lakeside Dental",
+  "result": {
+   "input": "https://lakeside-dental.test/",
+   "url": "https://lakeside-dental.test/",
+   "startUrl": "https://lakeside-dental.test/",
+   "title": "Lakeside Dental | Family dentistry in Kestrel Falls, NY",
+   "auditedAt": "2026-12-26T03:10:06.764Z",
+   "ms": 26632,
+   "timings": {
+    "home": 16,
+    "robots": 1934,
+    "crawl": 8394,
+    "measure": 15422,
+    "evidence": 795
+   },
+   "requests": 7,
+   "pages": [
+    {
+     "url": "https://lakeside-dental.test/",
+     "status": 200,
+     "ms": 15,
+     "title": "Lakeside Dental | Family dentistry in Kestrel Falls, NY",
+     "description": "Lakeside Dental serves Kestrel Falls, New York. Family dentistry. Call or write for a free quote.",
+     "h1": "Family dentistry in Kestrel Falls",
+     "words": 73,
+     "linkedFrom": 4,
+     "noindex": false,
+     "unlinked": false
+    },
+    {
+     "url": "https://lakeside-dental.test/services",
+     "status": 200,
+     "ms": 14,
+     "title": "Services | Lakeside Dental",
+     "description": "What Lakeside Dental does in Kestrel Falls and nearby.",
+     "h1": "Our services",
+     "words": 67,
+     "linkedFrom": 4,
+     "noindex": false,
+     "unlinked": false
+    },
+    {
+     "url": "https://lakeside-dental.test/about",
+     "status": 200,
+     "ms": 10,
+     "title": "About | Lakeside Dental",
+     "description": "Who runs Lakeside Dental and how we work.",
+     "h1": "About Lakeside Dental",
+     "words": 54,
+     "linkedFrom": 4,
+     "noindex": false,
+     "unlinked": false
+    },
+    {
+     "url": "https://lakeside-dental.test/contact",
+     "status": 200,
+     "ms": 11,
+     "title": "Contact | Lakeside Dental",
+     "description": "How to reach Lakeside Dental in Kestrel Falls.",
+     "h1": "Contact us",
+     "words": 62,
+     "linkedFrom": 4,
+     "noindex": false,
+     "unlinked": false
+    },
+    {
+     "url": "https://lakeside-dental.test/privacy",
+     "status": 200,
+     "ms": 11,
+     "title": "Privacy | Lakeside Dental",
+     "description": "What Lakeside Dental does with your details.",
+     "h1": "Privacy policy",
+     "words": 49,
+     "linkedFrom": 4,
+     "noindex": false,
+     "unlinked": false
+    }
+   ],
+   "skippedByRobots": [],
+   "unread": [],
+   "notChecked": [],
+   "cutShort": false,
+   "stopped": null,
+   "homeShot": "home.png",
+   "phone": {
+    "file": "phone.jpg",
+    "width": 980,
+    "height": 2121
+   },
+   "measured": {
+    "lighthouse": {
+     "version": "13.9.1",
+     "performance": 100,
+     "accessibility": 92,
+     "fcpMs": 782,
+     "lcpMs": 782,
+     "tbtMs": 0,
+     "cls": 0,
+     "bytes": 3502,
+     "lcpSnippet": "<p>",
+     "scriptBytes": 0,
+     "bigImages": [],
+     "biggest": {
+      "url": "https://lakeside-dental.test/",
+      "bytes": 3502
+     },
+     "runs": 3
+    },
+    "axe": {
+     "version": "4.14.1",
+     "violations": [
+      {
+       "rule": "image-alt",
+       "impact": "critical",
+       "help": "Images must have alternative text",
+       "count": 1,
+       "snippet": "<img width=\"640\" height=\"360\" src=\"data:image/svg+xml,%...\">",
+       "selector": "img"
+      }
+     ]
+    },
+    "errors": []
+   },
+   "score": {
+    "total": 78,
+    "mark": "amber",
+    "complete": true,
+    "categories": [
+     {
+      "id": "find",
+      "name": "Can customers find you",
+      "weight": 25,
+      "percent": 100,
+      "points": 25,
+      "mark": "green",
+      "findings": []
+     },
+     {
+      "id": "reach",
+      "name": "Can customers reach you",
+      "weight": 25,
+      "percent": 75,
+      "points": 18.8,
+      "mark": "amber",
+      "findings": [
+       "F2"
+      ]
+     },
+     {
+      "id": "phones",
+      "name": "Works on phones",
+      "weight": 15,
+      "percent": 0,
+      "points": 0,
+      "mark": "red",
+      "findings": [
+       "F1",
+       "F3"
+      ]
+     },
+     {
+      "id": "speed",
+      "name": "Speed",
+      "weight": 15,
+      "percent": 100,
+      "points": 15,
+      "mark": "green",
+      "findings": []
+     },
+     {
+      "id": "broken",
+      "name": "Broken things",
+      "weight": 10,
+      "percent": 100,
+      "points": 10,
+      "mark": "green",
+      "findings": []
+     },
+     {
+      "id": "a11y",
+      "name": "Accessibility",
+      "weight": 10,
+      "percent": 92,
+      "points": 9.2,
+      "mark": "green",
+      "findings": [
+       "F4"
+      ]
+     }
+    ]
+   },
+   "findings": [
+    {
+     "id": "F1",
+     "check": "phones.no_viewport",
+     "category": "phones",
+     "severity": "high",
+     "title": "The site is not set up for phones",
+     "detail": "The page has no viewport tag.",
+     "why": "Without the viewport tag, phones show a tiny copy of the desktop page.",
+     "fix": "Add the viewport tag and check each page on a phone.",
+     "evidence": {
+      "url": "https://lakeside-dental.test/",
+      "snippet": "No <meta name=\"viewport\"> tag in the page.",
+      "link": null,
+      "screenshot": "F1-phones-no_viewport.png",
+      "crop": false
+     }
+    },
+    {
+     "id": "F2",
+     "check": "reach.form_needs_js",
+     "category": "reach",
+     "severity": "medium",
+     "title": "The contact form is empty until a script loads",
+     "detail": "Without JavaScript the contact form renders empty.",
+     "why": "On a slow phone or with a blocked script, visitors see an empty box and no way to write to you.",
+     "fix": "Use a form that is in the page itself, or add a phone number and email link next to it that always show.",
+     "evidence": {
+      "url": "https://lakeside-dental.test/contact",
+      "snippet": "<div class=\"contact-form\" id=\"contact-form\"></div>",
+      "link": null,
+      "screenshot": "F2-reach-form_needs_js.png",
+      "crop": true
+     }
+    },
+    {
+     "id": "F3",
+     "check": "phones.small_text",
+     "category": "phones",
+     "severity": "medium",
+     "title": "The text is too small to read on a phone",
+     "detail": "100% of the text shows smaller than 12 pixels on a phone.",
+     "why": "Visitors have to pinch and zoom to read, and many leave.",
+     "fix": "Set body text to at least 16 pixels and keep small print above 12.",
+     "evidence": {
+      "url": "https://lakeside-dental.test/",
+      "snippet": "<a class=\"brand\" href=\"/\">Lakeside Dental</a>",
+      "link": null,
+      "screenshot": "F3-phones-small_text.png",
+      "crop": true,
+      "spot": {
+       "x": 0.018367346938775512,
+       "y": 0.008486562942008486,
+       "w": 0.15529336734693877,
+       "h": 0.011786892975011787
+      }
+     }
+    },
+    {
+     "id": "F4",
+     "check": "a11y.missing_alt",
+     "category": "a11y",
+     "severity": "medium",
+     "title": "Photos have no description",
+     "detail": "1 image has no alt text.",
+     "why": "People who use a screen reader, and Google, cannot tell what the photos show.",
+     "fix": "Add a short description (alt text) to every photo that carries meaning.",
+     "evidence": {
+      "url": "https://lakeside-dental.test/",
+      "snippet": "<img width=\"640\" height=\"360\" src=\"data:image/svg+xml,%...\">",
+      "link": null,
+      "screenshot": "F4-a11y-missing_alt.png",
+      "crop": true,
+      "spot": {
+       "x": 0.1306122448979592,
+       "y": 0.1130952380952381,
+       "w": 0.6530612244897959,
+       "h": 0.16973125884016974
+      }
+     }
+    }
+   ]
+  },
+  "proposal": {
+   "sections": [
+    {
+     "id": "wrong",
+     "heading": "What is wrong",
+     "items": [
+      {
+       "text": "Phones show a tiny copy of the desktop page because the site is not set up for phones.",
+       "cites": [
+        "F1"
+       ]
+      },
+      {
+       "text": "Visitors see an empty box and no way to write to you if JavaScript is slow or blocked.",
+       "cites": [
+        "F2"
+       ]
+      },
+      {
+       "text": "Text is too small to read on a phone, making visitors pinch and zoom.",
+       "cites": [
+        "F3"
+       ]
+      },
+      {
+       "text": "Photos have no description, so screen readers and Google can't tell what they show.",
+       "cites": [
+        "F4"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fixes",
+     "heading": "What I would fix, in this order",
+     "items": [
+      {
+       "text": "Add the viewport tag and check each page on a phone.",
+       "cites": [
+        "F1"
+       ]
+      },
+      {
+       "text": "Use a form that is in the page itself, or add a phone number and email link next to it that always show.",
+       "cites": [
+        "F2"
+       ]
+      },
+      {
+       "text": "Set body text to at least 16 pixels and keep small print above 12.",
+       "cites": [
+        "F3"
+       ]
+      },
+      {
+       "text": "Add a short description (alt text) to every photo that carries meaning.",
+       "cites": [
+        "F4"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "get",
+     "heading": "What you get",
+     "items": [
+      {
+       "text": "Phones will show the full page without zooming.",
+       "cites": [
+        "F1"
+       ]
+      },
+      {
+       "text": "Visitors can always find your contact info, even without JavaScript.",
+       "cites": [
+        "F2"
+       ]
+      },
+      {
+       "text": "Text will be easy to read on a phone without pinching.",
+       "cites": [
+        "F3"
+       ]
+      }
+     ]
+    }
+   ],
+   "flagged": false,
+   "removed": [],
+   "uncovered": [],
+   "stats": {
+    "sentences": 11,
+    "unsupportedBefore": 0,
+    "rewritten": false,
+    "sentencesAfter": 11,
+    "unsupportedAfterRewrite": 0,
+    "unsupportedDelivered": 0
+   },
+   "ms": 36634,
+   "model": "qwen3:8b"
+  }
+ },
+ {
+  "id": "32142abd7df190303d2454d5",
+  "name": "Riverbend Auto",
+  "result": {
+   "input": "https://riverbend-auto.test/",
+   "url": "https://riverbend-auto.test/",
+   "startUrl": "https://riverbend-auto.test/",
+   "title": "Home | My Site",
+   "auditedAt": "2026-12-26T03:11:10.066Z",
+   "ms": 20267,
+   "timings": {
+    "home": 14,
+    "robots": 1938,
+    "crawl": 1697,
+    "measure": 15418,
+    "evidence": 1131
+   },
+   "requests": 3,
+   "pages": [
+    {
+     "url": "https://riverbend-auto.test/",
+     "status": 200,
+     "ms": 14,
+     "title": "Home | My Site",
+     "description": "",
+     "h1": "Brakes, tires and inspections in Kestrel Falls",
+     "words": 77,
+     "linkedFrom": 0,
+     "noindex": false,
+     "unlinked": false
+    }
+   ],
+   "skippedByRobots": [
+    "https://riverbend-auto.test/services",
+    "https://riverbend-auto.test/about",
+    "https://riverbend-auto.test/contact",
+    "https://riverbend-auto.test/privacy"
+   ],
+   "unread": [],
+   "notChecked": [
+    "reach.no_contact_form"
+   ],
+   "cutShort": false,
+   "stopped": null,
+   "homeShot": "home.png",
+   "phone": {
+    "file": "phone.jpg",
+    "width": 390,
+    "height": 1062
+   },
+   "measured": {
+    "lighthouse": {
+     "version": "13.9.1",
+     "performance": 75,
+     "accessibility": 100,
+     "fcpMs": 755,
+     "lcpMs": 21456,
+     "tbtMs": 0,
+     "cls": 0,
+     "bytes": 4203290,
+     "lcpSnippet": "<img alt=\"Our shop floor\" width=\"640\" height=\"457\" src=\"/img/shop-floor.bmp\">",
+     "scriptBytes": 0,
+     "bigImages": [
+      {
+       "url": "https://riverbend-auto.test/img/shop-floor.bmp",
+       "bytes": 4200225
+      }
+     ],
+     "biggest": {
+      "url": "https://riverbend-auto.test/img/shop-floor.bmp",
+      "bytes": 4200225
+     },
+     "runs": 3
+    },
+    "axe": {
+     "version": "4.14.1",
+     "violations": []
+    },
+    "errors": []
+   },
+   "score": {
+    "total": 72,
+    "mark": "amber",
+    "complete": true,
+    "categories": [
+     {
+      "id": "find",
+      "name": "Can customers find you",
+      "weight": 25,
+      "percent": 0,
+      "points": 0,
+      "mark": "red",
+      "findings": [
+       "F1",
+       "F2",
+       "F4"
+      ]
+     },
+     {
+      "id": "reach",
+      "name": "Can customers reach you",
+      "weight": 25,
+      "percent": 100,
+      "points": 25,
+      "mark": "green",
+      "findings": []
+     },
+     {
+      "id": "phones",
+      "name": "Works on phones",
+      "weight": 15,
+      "percent": 100,
+      "points": 15,
+      "mark": "green",
+      "findings": []
+     },
+     {
+      "id": "speed",
+      "name": "Speed",
+      "weight": 15,
+      "percent": 80,
+      "points": 12,
+      "mark": "green",
+      "findings": [
+       "F3",
+       "F5",
+       "F6"
+      ]
+     },
+     {
+      "id": "broken",
+      "name": "Broken things",
+      "weight": 10,
+      "percent": 100,
+      "points": 10,
+      "mark": "green",
+      "findings": []
+     },
+     {
+      "id": "a11y",
+      "name": "Accessibility",
+      "weight": 10,
+      "percent": 100,
+      "points": 10,
+      "mark": "green",
+      "findings": []
+     }
+    ]
+   },
+   "findings": [
+    {
+     "id": "F1",
+     "check": "find.robots_block_all",
+     "category": "find",
+     "severity": "critical",
+     "title": "robots.txt blocks search engines from the whole site",
+     "detail": "robots.txt tells every search engine to stay out of the whole site.",
+     "why": "Google cannot read any page, so the site barely shows up in search.",
+     "fix": "Change robots.txt so search engines may read the site.",
+     "evidence": {
+      "url": "https://riverbend-auto.test/robots.txt",
+      "snippet": "User-agent: * Disallow: /",
+      "link": null,
+      "screenshot": "F1-find-robots_block_all.png",
+      "crop": false
+     }
+    },
+    {
+     "id": "F2",
+     "check": "find.builder_title",
+     "category": "find",
+     "severity": "high",
+     "title": "The page title is still the website builder default",
+     "detail": "The home page title is \"Home | My Site\".",
+     "why": "The title is the headline people see in Google. \"My Site\" tells them nothing about your business.",
+     "fix": "Write a title with the business name, the main service and the town.",
+     "evidence": {
+      "url": "https://riverbend-auto.test/",
+      "snippet": "<title>Home | My Site</title>",
+      "link": null,
+      "screenshot": "F2-find-builder_title.png",
+      "crop": false
+     }
+    },
+    {
+     "id": "F3",
+     "check": "speed.slow_lcp",
+     "category": "speed",
+     "severity": "high",
+     "title": "The page is slow to show up on a phone",
+     "detail": "The main part of the page takes about 21 seconds to show on a slow phone connection.",
+     "why": "Many people leave before a slow page finishes loading.",
+     "fix": "Shrink the largest image or block at the top of the page and load it first.",
+     "evidence": {
+      "url": "https://riverbend-auto.test/",
+      "snippet": "<img alt=\"Our shop floor\" width=\"640\" height=\"457\" src=\"/img/shop-floor.bmp\">",
+      "link": null,
+      "screenshot": "F3-speed-slow_lcp.png",
+      "crop": false
+     }
+    },
+    {
+     "id": "F4",
+     "check": "find.missing_meta_description",
+     "category": "find",
+     "severity": "medium",
+     "title": "No meta description",
+     "detail": "The home page has no meta description.",
+     "why": "Google often shows this text under your name; without it, it picks random words from the page.",
+     "fix": "Write one or two sentences that say what you do, where, and how to reach you.",
+     "evidence": {
+      "url": "https://riverbend-auto.test/",
+      "snippet": "No <meta name=\"description\"> tag in the page.",
+      "link": null,
+      "screenshot": "F4-find-missing_meta_description.png",
+      "crop": false
+     }
+    },
+    {
+     "id": "F5",
+     "check": "speed.heavy_page",
+     "category": "speed",
+     "severity": "medium",
+     "title": "The page is very heavy",
+     "detail": "The home page downloads 4.2 MB.",
+     "why": "A heavy page loads slowly and uses up visitors' mobile data.",
+     "fix": "Resize and compress the photos, and remove scripts nobody needs.",
+     "evidence": {
+      "url": "https://riverbend-auto.test/",
+      "snippet": "Largest file: https://riverbend-auto.test/img/shop-floor.bmp (4.2 MB)",
+      "link": "https://riverbend-auto.test/img/shop-floor.bmp",
+      "screenshot": "F5-speed-heavy_page.png",
+      "crop": false
+     }
+    },
+    {
+     "id": "F6",
+     "check": "speed.oversized_images",
+     "category": "speed",
+     "severity": "medium",
+     "title": "Photos are far bigger than they need to be",
+     "detail": "One image on the home page is larger than half a megabyte.",
+     "why": "Big photo files are the most common reason a small business site feels slow.",
+     "fix": "Resize the photos to the size they show at and save them as WebP.",
+     "evidence": {
+      "url": "https://riverbend-auto.test/",
+      "snippet": "https://riverbend-auto.test/img/shop-floor.bmp (4.2 MB)",
+      "link": "https://riverbend-auto.test/img/shop-floor.bmp",
+      "screenshot": "F6-speed-oversized_images.png",
+      "crop": false,
+      "items": [
+       {
+        "url": "https://riverbend-auto.test/img/shop-floor.bmp"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "proposal": {
+   "sections": [
+    {
+     "id": "wrong",
+     "heading": "What is wrong",
+     "items": [
+      {
+       "text": "robots.txt blocks search engines from the whole site.",
+       "cites": [
+        "F1"
+       ]
+      },
+      {
+       "text": "Google cannot read any page, so the site barely shows up in search.",
+       "cites": [
+        "F1"
+       ]
+      },
+      {
+       "text": "The page title is still the website builder default.",
+       "cites": [
+        "F2"
+       ]
+      },
+      {
+       "text": "The title is the headline people see in Google.",
+       "cites": [
+        "F2"
+       ]
+      },
+      {
+       "text": "\"My Site\" tells them nothing about your business.",
+       "cites": [
+        "F2"
+       ]
+      },
+      {
+       "text": "The page is slow to show up on a phone.",
+       "cites": [
+        "F3"
+       ]
+      },
+      {
+       "text": "Many people leave before a slow page finishes loading.",
+       "cites": [
+        "F3"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fixes",
+     "heading": "What I would fix, in this order",
+     "items": [
+      {
+       "text": "Change robots.txt so search engines may read the site.",
+       "cites": [
+        "F1"
+       ]
+      },
+      {
+       "text": "Write a title with the business name, the main service and the town.",
+       "cites": [
+        "F2"
+       ]
+      },
+      {
+       "text": "Shrink the largest image or block at the top of the page and load it first.",
+       "cites": [
+        "F3"
+       ]
+      },
+      {
+       "text": "Write one or two sentences that say what you do, where, and how to reach you.",
+       "cites": [
+        "F4"
+       ]
+      },
+      {
+       "text": "Resize and compress the photos, and remove scripts nobody needs.",
+       "cites": [
+        "F5"
+       ]
+      },
+      {
+       "text": "Resize the photos to the size they show at and save them as WebP.",
+       "cites": [
+        "F6"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "get",
+     "heading": "What you get",
+     "items": [
+      {
+       "text": "Google may read your site and list it in search.",
+       "cites": [
+        "F1"
+       ]
+      },
+      {
+       "text": "Your page title tells customers what your business does.",
+       "cites": [
+        "F2"
+       ]
+      },
+      {
+       "text": "Your page loads faster on a phone.",
+       "cites": [
+        "F3"
+       ]
+      }
+     ]
+    }
+   ],
+   "flagged": false,
+   "removed": [],
+   "uncovered": [],
+   "stats": {
+    "sentences": 16,
+    "unsupportedBefore": 0,
+    "rewritten": false,
+    "sentencesAfter": 16,
+    "unsupportedAfterRewrite": 0,
+    "unsupportedDelivered": 0
+   },
+   "ms": 55001,
+   "model": "qwen3:8b"
+  }
+ }
+]

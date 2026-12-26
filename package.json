@@ -1,0 +1,26 @@
+{
+  "name": "site-audit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Turns one small business website URL into a scored audit with evidence and a one page proposal. Code finds the facts and sets the score; a local model only writes.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=1 \"test/*.test.mjs\"",
+    "lint": "node tools/lint.mjs",
+    "check": "node tools/check.mjs",
+    "fixtures": "node fixtures/server.mjs",
+    "audit": "node src/cli.mjs",
+    "eval:fixtures": "node eval/fixtures.mjs",
+    "eval:stability": "node eval/stability.mjs",
+    "eval:proposal": "node eval/proposal.mjs"
+  },
+  "dependencies": {
+    "axe-core": "^4.14.1",
+    "better-sqlite3": "^13.2.0",
+    "lighthouse": "^13.9.1",
+    "playwright": "^1.66.1"
+  }
+}

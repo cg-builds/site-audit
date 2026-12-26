@@ -1,0 +1,5 @@
+#!/bin/bash
+# Lint and tests. Uses the local Node.js 22 when the packages are installed, else the dev image.
+cd "$(dirname "$0")/.."
+if command -v node >/dev/null && [ -d node_modules/playwright ]; then exec node tools/check.mjs; fi
+exec tools/dev node tools/check.mjs

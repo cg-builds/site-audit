@@ -1,0 +1,206 @@
+{
+  "note": "First run: the checks were final before any of these sites was read.",
+  "labels": "made in a browser by an AI session, not by a person",
+  "sites": {
+    "total": 20,
+    "leftOut": 0,
+    "audited": 19,
+    "blocked": 1,
+    "failed": 0
+  },
+  "flaws": {
+    "total": 12,
+    "withCheck": 10,
+    "caught": 8,
+    "missed": 2,
+    "blocked": 0,
+    "withoutCheck": 2
+  },
+  "controls": {
+    "sites": 8,
+    "audited": 7,
+    "blocked": 1,
+    "visibleAlarms": 3,
+    "wrongAlarms": 2,
+    "scores": [
+      65,
+      71,
+      72,
+      73,
+      83,
+      83,
+      96
+    ]
+  },
+  "secondLook": {
+    "seen": 3,
+    "gone": 0,
+    "unclear": 0,
+    "notReviewed": 9
+  },
+  "checks": [
+    {
+      "check": "broken.dead_button",
+      "labelled": 0,
+      "caught": 0,
+      "missed": 0,
+      "blocked": 0,
+      "alarms": 2,
+      "right": 0,
+      "wrong": 2,
+      "notReviewed": 0
+    },
+    {
+      "check": "broken.parked",
+      "labelled": 5,
+      "caught": 3,
+      "missed": 2,
+      "blocked": 0,
+      "alarms": 0,
+      "right": 0,
+      "wrong": 0,
+      "notReviewed": 0
+    },
+    {
+      "check": "broken.site_down",
+      "labelled": 4,
+      "caught": 4,
+      "missed": 0,
+      "blocked": 0,
+      "alarms": 0,
+      "right": 0,
+      "wrong": 0,
+      "notReviewed": 0
+    },
+    {
+      "check": "broken.wrong_redirect",
+      "labelled": 0,
+      "caught": 0,
+      "missed": 0,
+      "blocked": 0,
+      "alarms": 1,
+      "right": 1,
+      "wrong": 0,
+      "notReviewed": 0
+    },
+    {
+      "check": "find.builder_title",
+      "labelled": 0,
+      "caught": 0,
+      "missed": 0,
+      "blocked": 0,
+      "alarms": 2,
+      "right": 2,
+      "wrong": 0,
+      "notReviewed": 0
+    },
+    {
+      "check": "find.missing_title",
+      "labelled": 0,
+      "caught": 0,
+      "missed": 0,
+      "blocked": 0,
+      "alarms": 1,
+      "right": 1,
+      "wrong": 0,
+      "notReviewed": 0
+    },
+    {
+      "check": "find.thin_content",
+      "labelled": 1,
+      "caught": 1,
+      "missed": 0,
+      "blocked": 0,
+      "alarms": 0,
+      "right": 0,
+      "wrong": 0,
+      "notReviewed": 0
+    }
+  ],
+  "notCaught": [
+    {
+      "check": "broken.parked",
+      "kind": "domain for sale or expired",
+      "outcome": "missed",
+      "secondLook": "seen",
+      "reason": "the parking notice says 'Parked domain, buy it here', wording the parked check does not know"
+    },
+    {
+      "check": "broken.parked",
+      "kind": "domain for sale or expired",
+      "outcome": "missed",
+      "secondLook": "seen",
+      "reason": "the GoDaddy page says the domain 'is available on GoDaddy Auctions', wording the parked check does not know"
+    }
+  ],
+  "otherWrong": [
+    {
+      "check": "broken.dead_button",
+      "reason": "a tab strip on an inner page: the first tab is already open, so pressing it changes nothing",
+      "sites": 1,
+      "controls": 1
+    },
+    {
+      "check": "broken.dead_button",
+      "reason": "the business name as the logo link (href #!) on the home page; the logo class is inside the link, not around it",
+      "sites": 1,
+      "controls": 1
+    }
+  ],
+  "noCheck": [
+    {
+      "kind": "address belongs to another business",
+      "count": 1
+    },
+    {
+      "kind": "free builder address with builder ad",
+      "count": 1
+    }
+  ],
+  "firedOnSites": {
+    "find.no_local_business_schema": 8,
+    "find.no_share_preview": 8,
+    "reach.no_booking_link": 8,
+    "a11y.other_issues": 7,
+    "a11y.low_contrast": 6,
+    "trust.no_privacy_policy": 6,
+    "broken.site_down": 4,
+    "find.inner_no_description": 4,
+    "find.missing_h1": 4,
+    "find.orphan_pages": 4,
+    "reach.no_contact_form": 4,
+    "reach.no_email": 4,
+    "a11y.missing_alt": 3,
+    "broken.no_https": 3,
+    "broken.parked": 3,
+    "find.missing_meta_description": 3,
+    "speed.slow_lcp": 3,
+    "a11y.mouse_only": 2,
+    "broken.dead_button": 2,
+    "find.builder_title": 2,
+    "find.thin_content": 2,
+    "phones.small_tap_targets": 2,
+    "reach.phone_not_tappable": 2,
+    "trust.no_cookie_choice": 2,
+    "a11y.file_name_alt": 1,
+    "broken.mixed_content": 1,
+    "broken.wrong_redirect": 1,
+    "find.bad_canonical": 1,
+    "find.duplicate_titles": 1,
+    "find.inner_no_h1": 1,
+    "find.missing_title": 1,
+    "find.moved_links": 1,
+    "find.no_sitemap": 1,
+    "phones.no_viewport": 1,
+    "phones.sideways_scroll": 1,
+    "phones.small_text": 1,
+    "reach.form_needs_js": 1,
+    "reach.long_form": 1,
+    "reach.no_cta": 1,
+    "reach.no_phone": 1,
+    "speed.heavy_page": 1,
+    "speed.layout_shift": 1,
+    "speed.oversized_images": 1,
+    "trust.old_copyright": 1
+  }
+}
